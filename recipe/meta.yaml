@@ -3,7 +3,7 @@
 
 package:
   name: r-mlecens
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6dcedc79881e89ced1484395a4f409bf10824187b425bdfc8ec6fe805e5cf7dc
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
